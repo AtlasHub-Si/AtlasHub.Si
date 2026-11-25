@@ -1,3 +1,13 @@
+# AtlasHub.SI — Global Institutional Reference
+
+**Portfolio status:** Institutional reference; review overlap.
+
+AtlasHub is the global ecosystem, not a separate agent engine. The official website is atlashub.si; the organization profile and Galaxy are institutional references. Review overlap with AtlasHub.SI-WebSite before any consolidation.
+
+> Existing documentation is retained below for provenance. See the [AtlasHub institutional profile](https://github.com/AtlasHub-Si) for current product scope.
+
+---
+
 # AtlasHub.SI · Genesis
 **Uma empresa agêntica nascida no Centro-Oeste brasileiro, com ambição internacional.**
 
@@ -39,3 +49,7 @@ Atualização: 3 de novembro de 2026. Documento institucional; os nomes de produ
 ## AtlasHub.SI — legal identity, support and provenance
 
 This project forms part of the [AtlasHub.SI ecosystem](https://atlashub.si), stewarded with the [SergioMonteiro-Atlas](https://github.com/sergiomonteiro-atlas) source reference. See [ATLAS.md](ATLAS.md), [LEGAL.md](LEGAL.md) and [LICENSE](LICENSE) for the original-materials rights notice. **Legal:** legal@Atlas-SI.com · **Support:** support@AtlasHub.SI.
+
+
+---
+[AtlasHub.SI](https://atlashub.si) · London · Lisbon · Goiânia
